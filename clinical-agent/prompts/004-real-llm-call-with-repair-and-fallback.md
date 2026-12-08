@@ -5,4 +5,4 @@ Should produce: LLM client module + chain in /draft + 4 fake-client tests. You v
 
 ## Result
 
-Not yet committed. Uses Gemini (`GEMINI_API_KEY`) through its REST API with the existing `httpx`, so no new dependencies. Adds `llm_client.py`, the validate/repair/fallback/503 chain in `/draft`, and 4 fake-client tests.
+Commit `b5e1c37`. Uses Gemini (`GEMINI_API_KEY`) through its REST API with the existing `httpx`, so no new dependencies. Adds `llm_client.py`, the validate/repair/fallback/503 chain in `/draft`, and 4 fake-client tests.
